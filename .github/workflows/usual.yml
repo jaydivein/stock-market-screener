@@ -6,7 +6,8 @@ on:
       - 'stocks-usual.csv'
       - 'sync-usual.py'
       - 'requirements.txt'
-      - '.github/workflows/short-term.yml'
+      - '.github/workflows/usual.yml'
+      - 'publish_board.py'
   schedule:
     - cron: '15 0 * * 2-6'
   workflow_dispatch:
