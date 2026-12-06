@@ -1,6 +1,133 @@
 {
   "updated_at": "2026-12-05T22:51:41.935678+00:00",
-  "total": 0,
+  "total": 7,
   "success": 0,
-  "stocks": []
+  "stocks": [
+    {
+      "symbol": "ABN",
+      "isin": "NL0011540547",
+      "exchange": "AMS",
+      "name": "ABN AMRO Bank N.V.",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "EUR",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Awaiting first market-data sync"
+    },
+    {
+      "symbol": "DBK",
+      "isin": "DE0005140008",
+      "exchange": "GER",
+      "name": "Deutsche Bank AG",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "EUR",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Awaiting first market-data sync"
+    },
+    {
+      "symbol": "LU0823435473",
+      "isin": "LU0823435473",
+      "exchange": "",
+      "name": "BNP Paribas Funds US Growth Privilege C (mutual fund; NAV feed not verified)",
+      "provider_symbol": null,
+      "price": null,
+      "currency": null,
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Mutual fund NAV: no verified Yahoo ticker available"
+    },
+    {
+      "symbol": "SU",
+      "isin": "FR0000121972",
+      "exchange": "PAR",
+      "name": "Schneider Electric SE",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "EUR",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Awaiting first market-data sync"
+    },
+    {
+      "symbol": "AIR",
+      "isin": "NL0000235190",
+      "exchange": "PAR",
+      "name": "Airbus SE",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "EUR",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Awaiting first market-data sync"
+    },
+    {
+      "symbol": "ASML",
+      "isin": "NL0010273215",
+      "exchange": "AMS",
+      "name": "ASML Holding N.V.",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "EUR",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Awaiting first market-data sync"
+    },
+    {
+      "symbol": "GE",
+      "isin": "US3696043013",
+      "exchange": "NYSE",
+      "name": "GE Aerospace",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "USD",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "pending",
+      "error": "Awaiting first market-data sync"
+    }
+  ]
 }
