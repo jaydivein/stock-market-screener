@@ -1,133 +1,133 @@
 {
-  "updated_at": "2026-12-05T22:51:41.935678+00:00",
+  "updated_at": "2026-12-06T09:11:42.166619+00:00",
   "total": 7,
-  "success": 0,
+  "success": 7,
   "stocks": [
     {
       "symbol": "ABN",
       "isin": "NL0011540547",
       "exchange": "AMS",
       "name": "ABN AMRO Bank N.V.",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "ABN.AS",
+      "price": 38.73,
       "currency": "EUR",
-      "price_date": null,
+      "price_date": "2026-12-04",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 37.48,
+        "3m": 37.48,
+        "6m": 33.15,
+        "1y": 26.43
       },
-      "status": "pending",
-      "error": "Awaiting first market-data sync"
+      "status": "ok",
+      "error": null
     },
     {
       "symbol": "DBK",
       "isin": "DE0005140008",
       "exchange": "GER",
       "name": "Deutsche Bank AG",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "DBK.DE",
+      "price": 30.125,
       "currency": "EUR",
-      "price_date": null,
+      "price_date": "2026-12-04",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 29.07,
+        "3m": 27.925,
+        "6m": 26.96,
+        "1y": 24.76
       },
-      "status": "pending",
-      "error": "Awaiting first market-data sync"
+      "status": "ok",
+      "error": null
     },
     {
       "symbol": "LU0823435473",
       "isin": "LU0823435473",
       "exchange": "",
       "name": "BNP Paribas Funds US Growth Privilege C (mutual fund; NAV feed not verified)",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "LU0823435473",
+      "price": 630.46,
       "currency": null,
-      "price_date": null,
+      "price_date": "2026-12-03",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 561.4,
+        "3m": 561.4,
+        "6m": 561.4,
+        "1y": 518.96
       },
-      "status": "pending",
-      "error": "Mutual fund NAV: no verified Yahoo ticker available"
+      "status": "ok",
+      "error": null
     },
     {
       "symbol": "SU",
       "isin": "FR0000121972",
       "exchange": "PAR",
       "name": "Schneider Electric SE",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "SU.PA",
+      "price": 231.3,
       "currency": "EUR",
-      "price_date": null,
+      "price_date": "2026-12-04",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 216.65,
+        "3m": 216.65,
+        "6m": 216.65,
+        "1y": 216.65
       },
-      "status": "pending",
-      "error": "Awaiting first market-data sync"
+      "status": "ok",
+      "error": null
     },
     {
       "symbol": "AIR",
       "isin": "NL0000235190",
       "exchange": "PAR",
       "name": "Airbus SE",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "AIR.PA",
+      "price": 200.85,
       "currency": "EUR",
-      "price_date": null,
+      "price_date": "2026-12-04",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 189.96,
+        "3m": 185.6,
+        "6m": 174.96,
+        "1y": 159.18
       },
-      "status": "pending",
-      "error": "Awaiting first market-data sync"
+      "status": "ok",
+      "error": null
     },
     {
       "symbol": "ASML",
       "isin": "NL0010273215",
       "exchange": "AMS",
       "name": "ASML Holding N.V.",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "ASML.AS",
+      "price": 1235.0,
       "currency": "EUR",
-      "price_date": null,
+      "price_date": "2026-12-04",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 1131.6,
+        "3m": 1131.6,
+        "6m": 1131.6,
+        "1y": 874.0
       },
-      "status": "pending",
-      "error": "Awaiting first market-data sync"
+      "status": "ok",
+      "error": null
     },
     {
       "symbol": "GE",
       "isin": "US3696043013",
       "exchange": "NYSE",
       "name": "GE Aerospace",
-      "provider_symbol": null,
-      "price": null,
+      "provider_symbol": "GE",
+      "price": 336.82,
       "currency": "USD",
-      "price_date": null,
+      "price_date": "2026-12-04",
       "lows": {
-        "1m": null,
-        "3m": null,
-        "6m": null,
-        "1y": null
+        "1m": 309.62,
+        "3m": 285.64,
+        "6m": 285.64,
+        "1y": 273.25
       },
-      "status": "pending",
-      "error": "Awaiting first market-data sync"
+      "status": "ok",
+      "error": null
     }
   ]
 }
