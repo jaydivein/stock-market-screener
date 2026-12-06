@@ -26,6 +26,8 @@ def yahoo_symbol(row):
     ticker = clean(row["symbol"]).split("|")[0].strip()
     if not re.fullmatch(r"[A-Z0-9.\-^]{1,24}", ticker):
         raise ValueError("Invalid ticker")
+    if ticker == clean(row.get("isin", "")) and len(ticker) == 12:
+        raise ValueError("ISIN-only mutual fund: Yahoo Finance price ticker not verified; requires a fund NAV feed")
     exchange = clean(row.get("exchange", ""))
     if exchange and exchange not in EXCHANGE_SUFFIX:
         raise ValueError("Unknown exchange: " + exchange)
