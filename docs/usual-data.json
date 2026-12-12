@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:58:31.892102+00:00",
+  "updated_at": "2026-12-12T14:44:59.567496+00:00",
   "total": 7,
   "success": 7,
   "stocks": [
@@ -9,12 +9,12 @@
       "exchange": "AMS",
       "name": "ABN AMRO Bank N.V.",
       "provider_symbol": "ABN.AS",
-      "price": 36.94,
+      "price": 37.57,
       "currency": "EUR",
       "price_date": "2026-12-11",
       "lows": {
-        "1m": 36.94,
-        "3m": 36.94,
+        "1m": 37.48,
+        "3m": 37.48,
         "6m": 33.6,
         "1y": 26.43
       },
@@ -27,7 +27,7 @@
       "exchange": "GER",
       "name": "Deutsche Bank AG",
       "provider_symbol": "DBK.DE",
-      "price": 29.17,
+      "price": 29.54,
       "currency": "EUR",
       "price_date": "2026-12-11",
       "lows": {
@@ -63,7 +63,7 @@
       "exchange": "PAR",
       "name": "Schneider Electric SE",
       "provider_symbol": "SU.PA",
-      "price": 222.4,
+      "price": 226.0,
       "currency": "EUR",
       "price_date": "2026-12-11",
       "lows": {
@@ -81,7 +81,7 @@
       "exchange": "PAR",
       "name": "Airbus SE",
       "provider_symbol": "AIR.PA",
-      "price": 200.75,
+      "price": 202.6,
       "currency": "EUR",
       "price_date": "2026-12-11",
       "lows": {
@@ -99,7 +99,7 @@
       "exchange": "AMS",
       "name": "ASML Holding N.V.",
       "provider_symbol": "ASML.AS",
-      "price": 1175.8,
+      "price": 1214.8,
       "currency": "EUR",
       "price_date": "2026-12-11",
       "lows": {
@@ -117,7 +117,7 @@
       "exchange": "NYSE",
       "name": "GE Aerospace",
       "provider_symbol": "GE",
-      "price": 344.7599,
+      "price": 346.19,
       "currency": "USD",
       "price_date": "2026-12-11",
       "lows": {
