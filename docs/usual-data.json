@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:30:57.462556+00:00",
+  "updated_at": "2026-12-16T11:43:43.948334+00:00",
   "total": 7,
   "success": 7,
   "stocks": [
@@ -9,13 +9,13 @@
       "exchange": "AMS",
       "name": "ABN AMRO Bank N.V.",
       "provider_symbol": "ABN.AS",
-      "price": 36.2,
+      "price": 35.77,
       "currency": "EUR",
-      "price_date": "2026-12-15",
+      "price_date": "2026-12-16",
       "lows": {
-        "1m": 36.2,
-        "3m": 36.2,
-        "6m": 35.28,
+        "1m": 35.77,
+        "3m": 35.77,
+        "6m": 35.77,
         "1y": 26.43
       },
       "status": "ok",
@@ -27,11 +27,11 @@
       "exchange": "GER",
       "name": "Deutsche Bank AG",
       "provider_symbol": "DBK.DE",
-      "price": 28.49,
+      "price": 28.12,
       "currency": "EUR",
-      "price_date": "2026-12-15",
+      "price_date": "2026-12-16",
       "lows": {
-        "1m": 28.49,
+        "1m": 28.12,
         "3m": 27.925,
         "6m": 27.925,
         "1y": 24.76
@@ -63,9 +63,9 @@
       "exchange": "PAR",
       "name": "Schneider Electric SE",
       "provider_symbol": "SU.PA",
-      "price": 222.8,
+      "price": 222.05,
       "currency": "EUR",
-      "price_date": "2026-12-15",
+      "price_date": "2026-12-16",
       "lows": {
         "1m": 216.65,
         "3m": 216.65,
@@ -81,13 +81,13 @@
       "exchange": "PAR",
       "name": "Airbus SE",
       "provider_symbol": "AIR.PA",
-      "price": 200.1,
+      "price": 198.28,
       "currency": "EUR",
-      "price_date": "2026-12-15",
+      "price_date": "2026-12-16",
       "lows": {
         "1m": 189.96,
         "3m": 185.6,
-        "6m": 183.68,
+        "6m": 185.3,
         "1y": 159.18
       },
       "status": "ok",
@@ -99,9 +99,9 @@
       "exchange": "AMS",
       "name": "ASML Holding N.V.",
       "provider_symbol": "ASML.AS",
-      "price": 1197.4,
+      "price": 1227.0,
       "currency": "EUR",
-      "price_date": "2026-12-15",
+      "price_date": "2026-12-16",
       "lows": {
         "1m": 1131.6,
         "3m": 1131.6,
