@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:43:43.948334+00:00",
+  "updated_at": "2026-12-17T05:46:03.519367+00:00",
   "total": 7,
   "success": 7,
   "stocks": [
@@ -117,9 +117,9 @@
       "exchange": "NYSE",
       "name": "GE Aerospace",
       "provider_symbol": "GE",
-      "price": 329.64,
+      "price": 320.2,
       "currency": "USD",
-      "price_date": "2026-12-15",
+      "price_date": "2026-12-16",
       "lows": {
         "1m": 309.62,
         "3m": 285.64,
