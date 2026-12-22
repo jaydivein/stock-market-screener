@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:04:05.157678+00:00",
+  "updated_at": "2026-12-22T06:39:46.855347+00:00",
   "total": 7,
   "success": 7,
   "stocks": [
@@ -9,9 +9,9 @@
       "exchange": "AMS",
       "name": "ABN AMRO Bank N.V.",
       "provider_symbol": "ABN.AS",
-      "price": 36.62,
+      "price": 37.01,
       "currency": "EUR",
-      "price_date": "2026-12-17",
+      "price_date": "2026-12-18",
       "lows": {
         "1m": 35.98,
         "3m": 35.98,
@@ -27,9 +27,9 @@
       "exchange": "GER",
       "name": "Deutsche Bank AG",
       "provider_symbol": "DBK.DE",
-      "price": 29.105,
+      "price": 29.265,
       "currency": "EUR",
-      "price_date": "2026-12-17",
+      "price_date": "2026-12-18",
       "lows": {
         "1m": 28.105,
         "3m": 27.925,
@@ -63,9 +63,9 @@
       "exchange": "PAR",
       "name": "Schneider Electric SE",
       "provider_symbol": "SU.PA",
-      "price": 229.65,
+      "price": 230.8,
       "currency": "EUR",
-      "price_date": "2026-12-17",
+      "price_date": "2026-12-18",
       "lows": {
         "1m": 216.65,
         "3m": 216.65,
@@ -81,9 +81,9 @@
       "exchange": "PAR",
       "name": "Airbus SE",
       "provider_symbol": "AIR.PA",
-      "price": 196.82,
+      "price": 199.48,
       "currency": "EUR",
-      "price_date": "2026-12-17",
+      "price_date": "2026-12-18",
       "lows": {
         "1m": 189.96,
         "3m": 185.6,
@@ -99,14 +99,14 @@
       "exchange": "AMS",
       "name": "ASML Holding N.V.",
       "provider_symbol": "ASML.AS",
-      "price": 1299.0,
+      "price": 1322.6,
       "currency": "EUR",
-      "price_date": "2026-12-17",
+      "price_date": "2026-12-18",
       "lows": {
         "1m": 1131.6,
         "3m": 1131.6,
         "6m": 1131.6,
-        "1y": 874.0
+        "1y": 892.7
       },
       "status": "ok",
       "error": null
@@ -117,11 +117,11 @@
       "exchange": "NYSE",
       "name": "GE Aerospace",
       "provider_symbol": "GE",
-      "price": 339.44,
+      "price": 349.22,
       "currency": "USD",
-      "price_date": "2026-12-18",
+      "price_date": "2026-12-21",
       "lows": {
-        "1m": 309.62,
+        "1m": 316.98,
         "3m": 285.64,
         "6m": 285.64,
         "1y": 273.25
