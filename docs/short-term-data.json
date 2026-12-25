@@ -10,7 +10,7 @@
       "name": "BNP Taiwan Semiconductor Manufacturing Turbo Long SL 250.3000 STR 233.1800 R 10",
       "provider_symbol": null,
       "price": null,
-      "currency": null,
+      "currency": "EUR",
       "price_date": null,
       "lows": {
         "1m": null,
@@ -18,8 +18,8 @@
         "6m": null,
         "1y": null
       },
-      "status": "error",
-      "error": "Leveraged BNP Turbo 0UA6B: no verified turbo quote history; do not use TSM underlying prices"
+      "status": "unsupported",
+      "error": "BNP leveraged turbo: stock-price provider does not supply verified historical turbo prices"
     }
   ]
 }
