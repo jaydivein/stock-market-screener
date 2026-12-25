@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:54:44.151336+00:00",
+  "updated_at": "2026-12-25T12:29:27.140808+00:00",
   "total": 8,
   "success": 7,
   "stocks": [
@@ -9,9 +9,9 @@
       "exchange": "AMS",
       "name": "ABN AMRO Bank N.V.",
       "provider_symbol": "ABN.AS",
-      "price": 38.1,
+      "price": 38.42,
       "currency": "EUR",
-      "price_date": "2026-12-23",
+      "price_date": "2026-12-24",
       "lows": {
         "1m": 35.98,
         "3m": 35.98,
@@ -65,7 +65,7 @@
       "provider_symbol": "SU.PA",
       "price": 235.85,
       "currency": "EUR",
-      "price_date": "2026-12-23",
+      "price_date": "2026-12-24",
       "lows": {
         "1m": 216.65,
         "3m": 216.65,
@@ -81,11 +81,11 @@
       "exchange": "PAR",
       "name": "Airbus SE",
       "provider_symbol": "AIR.PA",
-      "price": 210.35,
+      "price": 210.2,
       "currency": "EUR",
-      "price_date": "2026-12-23",
+      "price_date": "2026-12-24",
       "lows": {
-        "1m": 190,
+        "1m": 190.0,
         "3m": 185.6,
         "6m": 185.6,
         "1y": 159.18
@@ -99,14 +99,14 @@
       "exchange": "AMS",
       "name": "ASML Holding N.V.",
       "provider_symbol": "ASML.AS",
-      "price": 1262.2,
+      "price": 1271.8,
       "currency": "EUR",
-      "price_date": "2026-12-23",
+      "price_date": "2026-12-24",
       "lows": {
         "1m": 1131.6,
         "3m": 1131.6,
         "6m": 1131.6,
-        "1y": 899
+        "1y": 899.0
       },
       "status": "ok",
       "error": null
