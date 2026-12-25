@@ -1,6 +1,25 @@
 {
   "updated_at": "2026-12-25T03:24:46.982914+00:00",
-  "total": 0,
+  "total": 1,
   "success": 0,
-  "stocks": []
+  "stocks": [
+    {
+      "symbol": "0UA6B",
+      "isin": "NLBNPNL3BDL7",
+      "exchange": "BNP OTC",
+      "name": "BNP Taiwan Semiconductor Manufacturing Turbo Long SL 250.3000 STR 233.1800 R 10",
+      "provider_symbol": null,
+      "price": null,
+      "currency": "EUR",
+      "price_date": null,
+      "lows": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "status": "unsupported",
+      "error": "Leveraged BNP Turbo: historical instrument prices unavailable from configured stock feed; do not substitute TSMC underlying quotes."
+    }
+  ]
 }
