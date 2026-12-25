@@ -1,1 +1,26 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url=./index.html#short-term"><title>Short-Term Stock Screener</title><style>body{font-family:system-ui,Arial,sans-serif;padding:30px;color:#16243a}a{color:#2358a8}</style><script>location.replace('./index.html#short-term');</script></head><body><h1>Short-Term Stock Screener</h1><p>The short-term board is now a tab inside the main dashboard.</p><p><a href="./index.html#short-term">Open Short-Term Stock Screener</a></p></body></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Short-Term Stock Screener — Market Pulse</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#142034;background:#f5f7fb}
+body{margin:0}main{max-width:1180px;margin:auto;padding:20px}
+h1{font-size:27px;margin:6px 0}.muted{color:#607185}a{color:#245ac0}
+section{background:white;border:1px solid #dfe5ed;padding:16px;border-radius:12px;margin:14px 0}
+.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:10px 12px;border-bottom:1px solid #e8edf5;text-align:right}th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
+th{background:#f4f7fc}button{padding:9px 14px;border:1px solid #c8d3e2;border-radius:7px;background:white;cursor:pointer}
+</style></head>
+<body><main><p><a href="./index.html#short-term">← Main dashboard · Short-Term tab</a></p>
+<h1>Short-Term Stock Screener</h1>
+<p class="muted">Standalone display of your Short-Term watchlist; last close and period-low values appear only when verified instrument data is available.</p>
+<section><button id="reload" type="button">Reload saved prices</button> <a href="https://github.com/jaydivein/stock-market-screener/edit/main/stocks-short-term.csv" target="_blank" rel="noopener">Edit Short-Term watchlist</a>
+<p id="status" class="muted">Loading saved watchlist…</p>
+<div class="tablewrap"><table><thead><tr><th>#</th><th>Ticker</th><th>Company / ISIN</th><th>Exchange</th><th>Last close</th><th>1M low</th><th>3M low</th><th>6M low</th><th>1Y low</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<p class="muted">The BNP 0UA6B turbo is a leveraged instrument, not a TSMC share. No underlying equity quote is substituted for its unavailable turbo price history.</p>
+</main><script>
+const fixed={symbol:'0UA6B',isin:'NLBNPNL3BDL7',exchange:'BNP OTC',name:'BNP Taiwan Semiconductor Manufacturing Turbo Long SL 250.3000 STR 233.1800 R 10',price:null,currency:'EUR',lows:{'1m':null,'3m':null,'6m':null,'1y':null}};
+const clean=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=(n,c)=>n==null?'—':Number(n).toLocaleString(undefined,{maximumFractionDigits:4})+' '+clean(c||'');
+function show(items){document.getElementById('rows').innerHTML=items.map((r,i)=>'<tr><td>'+(i+1)+'</td><td><b>'+clean(r.symbol)+'</b></td><td>'+clean(r.name)+'<div class="muted">'+clean(r.isin)+'</div></td><td>'+clean(r.exchange)+'</td><td>'+money(r.price,r.currency)+'</td>'+['1m','3m','6m','1y'].map(k=>'<td>'+money(r.lows?.[k],r.currency)+'</td>').join('')+'</tr>').join('');}
+async function load(){show([fixed]);try{let r=await fetch('./short-term-data.json?refresh='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);let d=await r.json();let items=Array.isArray(d.stocks)?d.stocks:[];if(!items.some(x=>x.isin===fixed.isin))items.push(fixed);show(items);document.getElementById('status').textContent=items.length+' instrument(s) in Short-Term Screener. Unsupported prices are shown as —.';}catch(e){document.getElementById('status').textContent='Published price data unavailable ('+e.message+'); showing the saved BNP turbo entry.'}}
+document.getElementById('reload').onclick=load;load();
+</script></body></html>
