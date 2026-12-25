@@ -108,6 +108,9 @@ def sync():
             ticker_rows.setdefault(ticker, []).append(result)
         except Exception as exc:
             result["error"] = str(exc)[:180]
+            if result["isin"] == "NLBNPNL3BDL7":
+                result["status"] = "unsupported"
+                result["currency"] = "EUR"
         results.append(result)
 
     tickers = list(ticker_rows)
