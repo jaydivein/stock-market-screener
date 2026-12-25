@@ -26,6 +26,8 @@ def yahoo_symbol(row):
     ticker = clean(row["symbol"]).split("|")[0].strip()
     if not re.fullmatch(r"[A-Z0-9.\-^]{1,24}", ticker):
         raise ValueError("Invalid ticker")
+    if clean(row.get("isin", "")) == "NLBNPNL3BDL7":
+        raise ValueError("Leveraged BNP Turbo 0UA6B: no verified turbo quote history; do not use TSM underlying prices")
     exchange = clean(row.get("exchange", ""))
     if exchange and exchange not in EXCHANGE_SUFFIX:
         raise ValueError("Unknown exchange: " + exchange)
