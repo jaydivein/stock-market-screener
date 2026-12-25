@@ -28,6 +28,8 @@ def yahoo_symbol(row):
         raise ValueError("Invalid ticker")
     if ticker == clean(row.get("isin", "")) and len(ticker) == 12:
         raise ValueError("ISIN-only mutual fund: Yahoo Finance price ticker not verified; requires a fund NAV feed")
+    if clean(row.get("isin", "")) == "NLBNPNL3BDL7":
+        raise ValueError("Leveraged BNP Turbo 0UA6B: no verified turbo quote history; do not use TSM underlying prices")
     exchange = clean(row.get("exchange", ""))
     if exchange and exchange not in EXCHANGE_SUFFIX:
         raise ValueError("Unknown exchange: " + exchange)
@@ -108,6 +110,9 @@ def sync():
             ticker_rows.setdefault(ticker, []).append(result)
         except Exception as exc:
             result["error"] = str(exc)[:180]
+            if clean(row.get("isin", "")) == "NLBNPNL3BDL7":
+                result["status"] = "unsupported"
+                result["currency"] = "EUR"
         results.append(result)
 
     tickers = list(ticker_rows)
