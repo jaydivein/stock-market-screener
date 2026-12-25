@@ -68,7 +68,7 @@ el('search').value='';
 el('filter').value='all';
 el('region').value='all';
 el('filter').querySelector('[value="growth"]').disabled=board!=='main';
-stocks=[];render();refresh();
+stocks=board==='short'?[{symbol:'0UA6B',isin:'NLBNPNL3BDL7',exchange:'BNP OTC',name:'BNP Taiwan Semiconductor Manufacturing Turbo Long SL 250.3000 STR 233.1800 R 10',provider_symbol:null,price:null,currency:'EUR',price_date:null,lows:{'1m':null,'3m':null,'6m':null,'1y':null},status:'unsupported',error:'Turbo price history unavailable from current quote provider'}]:[];render();refresh();
 }
 let refreshId=0;
 async function refresh(){
@@ -83,6 +83,7 @@ try{
  const data=await response.json();
  if(requestId!==refreshId||requestedBoard!==board)return;
  stocks=Array.isArray(data.stocks)?data.stocks:[];
+ if(requestedBoard==='short'&&!stocks.some(r=>r.isin==='NLBNPNL3BDL7'))stocks.push({symbol:'0UA6B',isin:'NLBNPNL3BDL7',exchange:'BNP OTC',name:'BNP Taiwan Semiconductor Manufacturing Turbo Long SL 250.3000 STR 233.1800 R 10',provider_symbol:null,price:null,currency:'EUR',price_date:null,lows:{'1m':null,'3m':null,'6m':null,'1y':null},status:'unsupported',error:'Turbo price history unavailable from current quote provider'});
  const oldFormat=stocks.some(r=>r.returns&&!r.lows);
  render();
  const updated=data.updated_at?new Date(data.updated_at):null;
