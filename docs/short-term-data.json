@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:32:14.744503+00:00",
+  "updated_at": "2026-12-26T03:24:28.199533+00:00",
   "total": 1,
   "success": 0,
   "stocks": [
@@ -19,7 +19,7 @@
         "1y": null
       },
       "status": "unsupported",
-      "error": "BNP leveraged turbo: stock-price provider does not supply verified historical turbo prices"
+      "error": "Leveraged BNP Turbo 0UA6B: no verified turbo quote history; do not use TSM underlying prices"
     }
   ]
 }
