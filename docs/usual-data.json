@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:47:20.982713+00:00",
+  "updated_at": "2026-12-29T06:59:46.448260+00:00",
   "total": 8,
   "success": 7,
   "stocks": [
@@ -9,9 +9,9 @@
       "exchange": "AMS",
       "name": "ABN AMRO Bank N.V.",
       "provider_symbol": "ABN.AS",
-      "price": 38.42,
+      "price": 38.58,
       "currency": "EUR",
-      "price_date": "2026-12-24",
+      "price_date": "2026-12-28",
       "lows": {
         "1m": 35.98,
         "3m": 35.98,
@@ -27,9 +27,9 @@
       "exchange": "GER",
       "name": "Deutsche Bank AG",
       "provider_symbol": "DBK.DE",
-      "price": 30.52,
+      "price": 30.85,
       "currency": "EUR",
-      "price_date": "2026-12-23",
+      "price_date": "2026-12-28",
       "lows": {
         "1m": 28.105,
         "3m": 27.925,
@@ -99,14 +99,14 @@
       "exchange": "AMS",
       "name": "ASML Holding N.V.",
       "provider_symbol": "ASML.AS",
-      "price": 1271.8,
+      "price": 1298.0,
       "currency": "EUR",
-      "price_date": "2026-12-24",
+      "price_date": "2026-12-28",
       "lows": {
-        "1m": 1131.6,
+        "1m": 1185.0,
         "3m": 1131.6,
         "6m": 1131.6,
-        "1y": 899.0
+        "1y": 906.8
       },
       "status": "ok",
       "error": null
@@ -117,11 +117,11 @@
       "exchange": "NYSE",
       "name": "GE Aerospace",
       "provider_symbol": "GE",
-      "price": 360.12,
+      "price": 359.23,
       "currency": "USD",
-      "price_date": "2026-12-24",
+      "price_date": "2026-12-28",
       "lows": {
-        "1m": 316.98,
+        "1m": 320.2,
         "3m": 285.64,
         "6m": 285.64,
         "1y": 273.25
