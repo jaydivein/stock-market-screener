@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:59:46.448260+00:00",
+  "updated_at": "2026-12-30T06:13:07.972804+00:00",
   "total": 8,
   "success": 7,
   "stocks": [
@@ -63,11 +63,11 @@
       "exchange": "PAR",
       "name": "Schneider Electric SE",
       "provider_symbol": "SU.PA",
-      "price": 235.85,
+      "price": 236.95,
       "currency": "EUR",
-      "price_date": "2026-12-24",
+      "price_date": "2026-12-28",
       "lows": {
-        "1m": 216.65,
+        "1m": 221.1,
         "3m": 216.65,
         "6m": 216.65,
         "1y": 216.65
@@ -81,11 +81,11 @@
       "exchange": "PAR",
       "name": "Airbus SE",
       "provider_symbol": "AIR.PA",
-      "price": 210.2,
+      "price": 209.4,
       "currency": "EUR",
-      "price_date": "2026-12-24",
+      "price_date": "2026-12-28",
       "lows": {
-        "1m": 190.0,
+        "1m": 190.42,
         "3m": 185.6,
         "6m": 185.6,
         "1y": 159.18
@@ -117,9 +117,9 @@
       "exchange": "NYSE",
       "name": "GE Aerospace",
       "provider_symbol": "GE",
-      "price": 359.23,
+      "price": 354.47,
       "currency": "USD",
-      "price_date": "2026-12-28",
+      "price_date": "2026-12-29",
       "lows": {
         "1m": 320.2,
         "3m": 285.64,
